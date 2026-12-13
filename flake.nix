@@ -127,7 +127,6 @@
             # export FLUTTER_STORAGE_BASE_URL="https://pub.myket.ir"
           '';
 
-          runScript = "zsh";
         };
       in
       {
